@@ -27,6 +27,6 @@ spawn_points:
 Thanks to [xNexusACS](https://github.com/xNexusACS/SCP-559) and [Kyle's Projekt](https://github.com/Kyle-s-Project/SCP-559) for the original/edited source.
 
 
-## 2.0.0 compatibility update
+## 2.1.0 compatibility update
 
-Updated for SCP:SL 14.2.7 / EXILED 9.14.2 / ProjectMER 2026.7.6.1. See [BUILD.md](BUILD.md) for reproducible build and installation steps.
+Updated for SCP:SL 14.2.8 / EXILED 9.15.2 / ProjectMER 2026.7.6.1. See [BUILD.md](BUILD.md) for reproducible build and installation steps.
