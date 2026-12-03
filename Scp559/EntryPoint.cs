@@ -13,9 +13,9 @@ public class EntryPoint : Plugin<Config>
 
     public override string Prefix { get; } = "scp_559";
 
-    public override Version Version { get; } = new(2, 1, 0);
+    public override Version Version { get; } = new(2, 1, 1);
 
-    public override Version RequiredExiledVersion { get; } = new(9, 15, 2);
+    public override Version RequiredExiledVersion { get; } = new(9, 15, 3);
 
     internal static EntryPoint Instance;
 

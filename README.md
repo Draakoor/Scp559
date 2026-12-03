@@ -4,9 +4,9 @@ Remember the funny cake that makes the people small and change the players voice
 
 ## Install Instructions
 - Download EXILED (https://github.com/ExMod-Team/EXILED).
-- Install MapEditorReborn (https://discord.com/channels/947849283514814486/995694845903524002)
-- Download and install the plugin with the default schematic provided in the Release or create your own.
-- Place the schematic in the MapEditorReborn schematics folder.
+- Install [ProjectMER 2026.7.6.1](https://github.com/Michal78900/ProjectMER/releases/tag/2026.7.6.1).
+- Extract the [SCP-559 2.1.1 release](https://github.com/Draakoor/Scp559/releases/tag/v2.1.1).
+- Merge `EXILED/` into the EXILED configuration root and `LabAPI/` into the SCP Secret Laboratory LabAPI root. Restart the server.
 
 ## Configuration
 To load correctly the schematic, the plugin needs the SpawnPoints config to be setted up to specific RoomTypes and local positions inside rooms.
@@ -27,6 +27,6 @@ spawn_points:
 Thanks to [xNexusACS](https://github.com/xNexusACS/SCP-559) and [Kyle's Projekt](https://github.com/Kyle-s-Project/SCP-559) for the original/edited source.
 
 
-## 2.1.0 compatibility update
+## 2.1.1 compatibility update
 
-Updated for SCP:SL 14.2.8 / EXILED 9.15.2 / ProjectMER 2026.7.6.1. See [BUILD.md](BUILD.md) for reproducible build and installation steps.
+Updated for SCP:SL 14.2.9 / EXILED 9.15.3 / ProjectMER 2026.7.6.1. [Download 2.1.1](https://github.com/Draakoor/Scp559/releases/tag/v2.1.1). See [BUILD.md](BUILD.md) for reproducible build and installation steps.
